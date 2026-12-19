@@ -1,0 +1,390 @@
+// This is a generated file - do not edit.
+//
+// Generated from emailauthn/v1/event.proto.
+
+// @dart = 3.3
+
+// ignore_for_file: annotate_overrides, camel_case_types, comment_references
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
+
+import 'dart:convert' as $convert;
+import 'dart:core' as $core;
+import 'dart:typed_data' as $typed_data;
+
+@$core.Deprecated('Use eventTypeDescriptor instead')
+const EventType$json = {
+  '1': 'EventType',
+  '2': [
+    {'1': 'EVENT_TYPE_UNSPECIFIED', '2': 0},
+    {'1': 'EVENT_TYPE_SIGN_IN_SUCCEEDED', '2': 1},
+    {'1': 'EVENT_TYPE_SIGN_IN_FAILED', '2': 2},
+    {'1': 'EVENT_TYPE_SIGN_IN_BLOCKED', '2': 3},
+    {'1': 'EVENT_TYPE_SIGN_IN_LOCKED', '2': 4},
+    {'1': 'EVENT_TYPE_CHALLENGE_CREATED', '2': 5},
+    {'1': 'EVENT_TYPE_CHALLENGE_VERIFIED', '2': 6},
+    {'1': 'EVENT_TYPE_CHALLENGE_FAILED', '2': 7},
+    {'1': 'EVENT_TYPE_EMAIL_SENT', '2': 8},
+    {'1': 'EVENT_TYPE_EMAIL_DELIVERED', '2': 9},
+    {'1': 'EVENT_TYPE_EMAIL_BOUNCED', '2': 10},
+    {'1': 'EVENT_TYPE_EMAIL_COMPLAINED', '2': 11},
+    {'1': 'EVENT_TYPE_EMAIL_FAILED', '2': 12},
+    {'1': 'EVENT_TYPE_USER_CREATED', '2': 13},
+    {'1': 'EVENT_TYPE_USER_UPDATED', '2': 14},
+    {'1': 'EVENT_TYPE_USER_DELETED', '2': 15},
+    {'1': 'EVENT_TYPE_USER_BLOCKED', '2': 16},
+    {'1': 'EVENT_TYPE_USER_UNBLOCKED', '2': 17},
+    {'1': 'EVENT_TYPE_USER_EVENTS_REDACTED', '2': 18},
+    {'1': 'EVENT_TYPE_USER_EMAIL_ADDED', '2': 19},
+    {'1': 'EVENT_TYPE_USER_EMAIL_VERIFIED', '2': 20},
+    {'1': 'EVENT_TYPE_USER_EMAIL_REMOVED', '2': 21},
+    {'1': 'EVENT_TYPE_USER_PRIMARY_EMAIL_CHANGED', '2': 22},
+    {'1': 'EVENT_TYPE_PASSWORD_SET', '2': 23},
+    {'1': 'EVENT_TYPE_PASSWORD_CHANGED', '2': 24},
+    {'1': 'EVENT_TYPE_PASSWORD_RESET', '2': 25},
+    {'1': 'EVENT_TYPE_PASSWORD_REMOVED', '2': 26},
+    {'1': 'EVENT_TYPE_PASSWORD_CHANGE_REQUIRED', '2': 27},
+    {'1': 'EVENT_TYPE_MFA_TOTP_ENROLLED', '2': 28},
+    {'1': 'EVENT_TYPE_MFA_TOTP_REMOVED', '2': 29},
+    {'1': 'EVENT_TYPE_MFA_RECOVERY_CODES_GENERATED', '2': 30},
+    {'1': 'EVENT_TYPE_MFA_RECOVERY_CODE_USED', '2': 31},
+    {'1': 'EVENT_TYPE_MFA_RECOVERY_CODES_REMOVED', '2': 32},
+    {'1': 'EVENT_TYPE_PASSKEY_REGISTERED', '2': 33},
+    {'1': 'EVENT_TYPE_PASSKEY_REMOVED', '2': 34},
+    {'1': 'EVENT_TYPE_PASSKEY_SIGN_COUNT_REGRESSED', '2': 35},
+    {'1': 'EVENT_TYPE_SOCIAL_LINKED', '2': 36},
+    {'1': 'EVENT_TYPE_SOCIAL_UNLINKED', '2': 37},
+    {'1': 'EVENT_TYPE_SESSION_CREATED', '2': 38},
+    {'1': 'EVENT_TYPE_SESSION_REVOKED', '2': 39},
+    {'1': 'EVENT_TYPE_SESSION_REUSE_DETECTED', '2': 40},
+    {'1': 'EVENT_TYPE_SESSION_REAUTHENTICATED', '2': 41},
+    {'1': 'EVENT_TYPE_GROUP_CREATED', '2': 42},
+    {'1': 'EVENT_TYPE_GROUP_UPDATED', '2': 43},
+    {'1': 'EVENT_TYPE_GROUP_DELETED', '2': 44},
+    {'1': 'EVENT_TYPE_GROUP_MEMBER_ADDED', '2': 45},
+    {'1': 'EVENT_TYPE_GROUP_MEMBER_REMOVED', '2': 46},
+    {'1': 'EVENT_TYPE_OIDC_AUTHORIZE_FAILED', '2': 47},
+    {'1': 'EVENT_TYPE_OIDC_TOKEN_FAILED', '2': 48},
+    {'1': 'EVENT_TYPE_OIDC_ACCESS_DENIED', '2': 49},
+    {'1': 'EVENT_TYPE_OIDC_LOGOUT', '2': 50},
+    {'1': 'EVENT_TYPE_PROJECT_CREATED', '2': 51},
+    {'1': 'EVENT_TYPE_PROJECT_UPDATED', '2': 52},
+    {'1': 'EVENT_TYPE_PROJECT_DELETED', '2': 53},
+    {'1': 'EVENT_TYPE_MEMBER_ADDED', '2': 54},
+    {'1': 'EVENT_TYPE_MEMBER_UPDATED', '2': 55},
+    {'1': 'EVENT_TYPE_MEMBER_REMOVED', '2': 56},
+    {'1': 'EVENT_TYPE_INVITATION_CREATED', '2': 57},
+    {'1': 'EVENT_TYPE_INVITATION_DELETED', '2': 58},
+    {'1': 'EVENT_TYPE_INVITATION_ACCEPTED', '2': 59},
+    {'1': 'EVENT_TYPE_API_KEY_CREATED', '2': 60},
+    {'1': 'EVENT_TYPE_API_KEY_REVOKED', '2': 61},
+    {'1': 'EVENT_TYPE_API_KEY_UPDATED', '2': 62},
+    {'1': 'EVENT_TYPE_EMAIL_PROVIDER_UPDATED', '2': 63},
+    {'1': 'EVENT_TYPE_EMAIL_PROVIDER_DELETED', '2': 64},
+    {'1': 'EVENT_TYPE_EMAIL_PROVIDER_TESTED', '2': 65},
+    {'1': 'EVENT_TYPE_BRANDING_UPDATED', '2': 66},
+    {'1': 'EVENT_TYPE_SIGN_IN_POLICY_UPDATED', '2': 67},
+    {'1': 'EVENT_TYPE_ABUSE_RULES_UPDATED', '2': 68},
+    {'1': 'EVENT_TYPE_SOCIAL_PROVIDER_CREATED', '2': 69},
+    {'1': 'EVENT_TYPE_SOCIAL_PROVIDER_UPDATED', '2': 70},
+    {'1': 'EVENT_TYPE_SOCIAL_PROVIDER_DELETED', '2': 71},
+    {'1': 'EVENT_TYPE_OIDC_CLIENT_CREATED', '2': 72},
+    {'1': 'EVENT_TYPE_OIDC_CLIENT_UPDATED', '2': 73},
+    {'1': 'EVENT_TYPE_OIDC_CLIENT_DELETED', '2': 74},
+    {'1': 'EVENT_TYPE_OIDC_CLIENT_SECRET_CREATED', '2': 75},
+    {'1': 'EVENT_TYPE_OIDC_CLIENT_SECRET_DELETED', '2': 76},
+    {'1': 'EVENT_TYPE_WEBHOOK_ENDPOINT_CREATED', '2': 77},
+    {'1': 'EVENT_TYPE_WEBHOOK_ENDPOINT_UPDATED', '2': 78},
+    {'1': 'EVENT_TYPE_WEBHOOK_ENDPOINT_DELETED', '2': 79},
+    {'1': 'EVENT_TYPE_WEBHOOK_ENDPOINT_SECRET_ROTATED', '2': 80},
+    {'1': 'EVENT_TYPE_SIGNING_KEY_ROTATED', '2': 81},
+    {'1': 'EVENT_TYPE_SUPPRESSION_CREATED', '2': 82},
+    {'1': 'EVENT_TYPE_SUPPRESSION_DELETED', '2': 83},
+    {'1': 'EVENT_TYPE_USERS_EXPORTED', '2': 84},
+    {'1': 'EVENT_TYPE_EMAIL_MESSAGE_VIEWED', '2': 85},
+    {'1': 'EVENT_TYPE_SECURITY_EVENTS_EXPORTED', '2': 86},
+    {'1': 'EVENT_TYPE_ACCOUNT_CREATED', '2': 87},
+    {'1': 'EVENT_TYPE_ACCOUNT_UPDATED', '2': 88},
+    {'1': 'EVENT_TYPE_ACCOUNT_DELETED', '2': 89},
+    {'1': 'EVENT_TYPE_PERSONAL_TOKEN_CREATED', '2': 90},
+    {'1': 'EVENT_TYPE_PERSONAL_TOKEN_REVOKED', '2': 91},
+    {'1': 'EVENT_TYPE_MCP_CONNECTION_APPROVED', '2': 92},
+    {'1': 'EVENT_TYPE_MCP_CONNECTION_DELETED', '2': 93},
+    {'1': 'EVENT_TYPE_INSTANCE_STARTED', '2': 94},
+    {'1': 'EVENT_TYPE_INSTANCE_CONFIG_CHANGED', '2': 95},
+    {'1': 'EVENT_TYPE_LICENSE_CHANGED', '2': 96},
+    {'1': 'EVENT_TYPE_ENCRYPTION_KEY_FORGOTTEN', '2': 97},
+  ],
+};
+
+/// Descriptor for `EventType`. Decode as a `google.protobuf.EnumDescriptorProto`.
+final $typed_data.Uint8List eventTypeDescriptor = $convert.base64Decode(
+    'CglFdmVudFR5cGUSGgoWRVZFTlRfVFlQRV9VTlNQRUNJRklFRBAAEiAKHEVWRU5UX1RZUEVfU0'
+    'lHTl9JTl9TVUNDRUVERUQQARIdChlFVkVOVF9UWVBFX1NJR05fSU5fRkFJTEVEEAISHgoaRVZF'
+    'TlRfVFlQRV9TSUdOX0lOX0JMT0NLRUQQAxIdChlFVkVOVF9UWVBFX1NJR05fSU5fTE9DS0VEEA'
+    'QSIAocRVZFTlRfVFlQRV9DSEFMTEVOR0VfQ1JFQVRFRBAFEiEKHUVWRU5UX1RZUEVfQ0hBTExF'
+    'TkdFX1ZFUklGSUVEEAYSHwobRVZFTlRfVFlQRV9DSEFMTEVOR0VfRkFJTEVEEAcSGQoVRVZFTl'
+    'RfVFlQRV9FTUFJTF9TRU5UEAgSHgoaRVZFTlRfVFlQRV9FTUFJTF9ERUxJVkVSRUQQCRIcChhF'
+    'VkVOVF9UWVBFX0VNQUlMX0JPVU5DRUQQChIfChtFVkVOVF9UWVBFX0VNQUlMX0NPTVBMQUlORU'
+    'QQCxIbChdFVkVOVF9UWVBFX0VNQUlMX0ZBSUxFRBAMEhsKF0VWRU5UX1RZUEVfVVNFUl9DUkVB'
+    'VEVEEA0SGwoXRVZFTlRfVFlQRV9VU0VSX1VQREFURUQQDhIbChdFVkVOVF9UWVBFX1VTRVJfRE'
+    'VMRVRFRBAPEhsKF0VWRU5UX1RZUEVfVVNFUl9CTE9DS0VEEBASHQoZRVZFTlRfVFlQRV9VU0VS'
+    'X1VOQkxPQ0tFRBAREiMKH0VWRU5UX1RZUEVfVVNFUl9FVkVOVFNfUkVEQUNURUQQEhIfChtFVk'
+    'VOVF9UWVBFX1VTRVJfRU1BSUxfQURERUQQExIiCh5FVkVOVF9UWVBFX1VTRVJfRU1BSUxfVkVS'
+    'SUZJRUQQFBIhCh1FVkVOVF9UWVBFX1VTRVJfRU1BSUxfUkVNT1ZFRBAVEikKJUVWRU5UX1RZUE'
+    'VfVVNFUl9QUklNQVJZX0VNQUlMX0NIQU5HRUQQFhIbChdFVkVOVF9UWVBFX1BBU1NXT1JEX1NF'
+    'VBAXEh8KG0VWRU5UX1RZUEVfUEFTU1dPUkRfQ0hBTkdFRBAYEh0KGUVWRU5UX1RZUEVfUEFTU1'
+    'dPUkRfUkVTRVQQGRIfChtFVkVOVF9UWVBFX1BBU1NXT1JEX1JFTU9WRUQQGhInCiNFVkVOVF9U'
+    'WVBFX1BBU1NXT1JEX0NIQU5HRV9SRVFVSVJFRBAbEiAKHEVWRU5UX1RZUEVfTUZBX1RPVFBfRU'
+    '5ST0xMRUQQHBIfChtFVkVOVF9UWVBFX01GQV9UT1RQX1JFTU9WRUQQHRIrCidFVkVOVF9UWVBF'
+    'X01GQV9SRUNPVkVSWV9DT0RFU19HRU5FUkFURUQQHhIlCiFFVkVOVF9UWVBFX01GQV9SRUNPVk'
+    'VSWV9DT0RFX1VTRUQQHxIpCiVFVkVOVF9UWVBFX01GQV9SRUNPVkVSWV9DT0RFU19SRU1PVkVE'
+    'ECASIQodRVZFTlRfVFlQRV9QQVNTS0VZX1JFR0lTVEVSRUQQIRIeChpFVkVOVF9UWVBFX1BBU1'
+    'NLRVlfUkVNT1ZFRBAiEisKJ0VWRU5UX1RZUEVfUEFTU0tFWV9TSUdOX0NPVU5UX1JFR1JFU1NF'
+    'RBAjEhwKGEVWRU5UX1RZUEVfU09DSUFMX0xJTktFRBAkEh4KGkVWRU5UX1RZUEVfU09DSUFMX1'
+    'VOTElOS0VEECUSHgoaRVZFTlRfVFlQRV9TRVNTSU9OX0NSRUFURUQQJhIeChpFVkVOVF9UWVBF'
+    'X1NFU1NJT05fUkVWT0tFRBAnEiUKIUVWRU5UX1RZUEVfU0VTU0lPTl9SRVVTRV9ERVRFQ1RFRB'
+    'AoEiYKIkVWRU5UX1RZUEVfU0VTU0lPTl9SRUFVVEhFTlRJQ0FURUQQKRIcChhFVkVOVF9UWVBF'
+    'X0dST1VQX0NSRUFURUQQKhIcChhFVkVOVF9UWVBFX0dST1VQX1VQREFURUQQKxIcChhFVkVOVF'
+    '9UWVBFX0dST1VQX0RFTEVURUQQLBIhCh1FVkVOVF9UWVBFX0dST1VQX01FTUJFUl9BRERFRBAt'
+    'EiMKH0VWRU5UX1RZUEVfR1JPVVBfTUVNQkVSX1JFTU9WRUQQLhIkCiBFVkVOVF9UWVBFX09JRE'
+    'NfQVVUSE9SSVpFX0ZBSUxFRBAvEiAKHEVWRU5UX1RZUEVfT0lEQ19UT0tFTl9GQUlMRUQQMBIh'
+    'Ch1FVkVOVF9UWVBFX09JRENfQUNDRVNTX0RFTklFRBAxEhoKFkVWRU5UX1RZUEVfT0lEQ19MT0'
+    'dPVVQQMhIeChpFVkVOVF9UWVBFX1BST0pFQ1RfQ1JFQVRFRBAzEh4KGkVWRU5UX1RZUEVfUFJP'
+    'SkVDVF9VUERBVEVEEDQSHgoaRVZFTlRfVFlQRV9QUk9KRUNUX0RFTEVURUQQNRIbChdFVkVOVF'
+    '9UWVBFX01FTUJFUl9BRERFRBA2Eh0KGUVWRU5UX1RZUEVfTUVNQkVSX1VQREFURUQQNxIdChlF'
+    'VkVOVF9UWVBFX01FTUJFUl9SRU1PVkVEEDgSIQodRVZFTlRfVFlQRV9JTlZJVEFUSU9OX0NSRU'
+    'FURUQQORIhCh1FVkVOVF9UWVBFX0lOVklUQVRJT05fREVMRVRFRBA6EiIKHkVWRU5UX1RZUEVf'
+    'SU5WSVRBVElPTl9BQ0NFUFRFRBA7Eh4KGkVWRU5UX1RZUEVfQVBJX0tFWV9DUkVBVEVEEDwSHg'
+    'oaRVZFTlRfVFlQRV9BUElfS0VZX1JFVk9LRUQQPRIeChpFVkVOVF9UWVBFX0FQSV9LRVlfVVBE'
+    'QVRFRBA+EiUKIUVWRU5UX1RZUEVfRU1BSUxfUFJPVklERVJfVVBEQVRFRBA/EiUKIUVWRU5UX1'
+    'RZUEVfRU1BSUxfUFJPVklERVJfREVMRVRFRBBAEiQKIEVWRU5UX1RZUEVfRU1BSUxfUFJPVklE'
+    'RVJfVEVTVEVEEEESHwobRVZFTlRfVFlQRV9CUkFORElOR19VUERBVEVEEEISJQohRVZFTlRfVF'
+    'lQRV9TSUdOX0lOX1BPTElDWV9VUERBVEVEEEMSIgoeRVZFTlRfVFlQRV9BQlVTRV9SVUxFU19V'
+    'UERBVEVEEEQSJgoiRVZFTlRfVFlQRV9TT0NJQUxfUFJPVklERVJfQ1JFQVRFRBBFEiYKIkVWRU'
+    '5UX1RZUEVfU09DSUFMX1BST1ZJREVSX1VQREFURUQQRhImCiJFVkVOVF9UWVBFX1NPQ0lBTF9Q'
+    'Uk9WSURFUl9ERUxFVEVEEEcSIgoeRVZFTlRfVFlQRV9PSURDX0NMSUVOVF9DUkVBVEVEEEgSIg'
+    'oeRVZFTlRfVFlQRV9PSURDX0NMSUVOVF9VUERBVEVEEEkSIgoeRVZFTlRfVFlQRV9PSURDX0NM'
+    'SUVOVF9ERUxFVEVEEEoSKQolRVZFTlRfVFlQRV9PSURDX0NMSUVOVF9TRUNSRVRfQ1JFQVRFRB'
+    'BLEikKJUVWRU5UX1RZUEVfT0lEQ19DTElFTlRfU0VDUkVUX0RFTEVURUQQTBInCiNFVkVOVF9U'
+    'WVBFX1dFQkhPT0tfRU5EUE9JTlRfQ1JFQVRFRBBNEicKI0VWRU5UX1RZUEVfV0VCSE9PS19FTk'
+    'RQT0lOVF9VUERBVEVEEE4SJwojRVZFTlRfVFlQRV9XRUJIT09LX0VORFBPSU5UX0RFTEVURUQQ'
+    'TxIuCipFVkVOVF9UWVBFX1dFQkhPT0tfRU5EUE9JTlRfU0VDUkVUX1JPVEFURUQQUBIiCh5FVk'
+    'VOVF9UWVBFX1NJR05JTkdfS0VZX1JPVEFURUQQURIiCh5FVkVOVF9UWVBFX1NVUFBSRVNTSU9O'
+    'X0NSRUFURUQQUhIiCh5FVkVOVF9UWVBFX1NVUFBSRVNTSU9OX0RFTEVURUQQUxIdChlFVkVOVF'
+    '9UWVBFX1VTRVJTX0VYUE9SVEVEEFQSIwofRVZFTlRfVFlQRV9FTUFJTF9NRVNTQUdFX1ZJRVdF'
+    'RBBVEicKI0VWRU5UX1RZUEVfU0VDVVJJVFlfRVZFTlRTX0VYUE9SVEVEEFYSHgoaRVZFTlRfVF'
+    'lQRV9BQ0NPVU5UX0NSRUFURUQQVxIeChpFVkVOVF9UWVBFX0FDQ09VTlRfVVBEQVRFRBBYEh4K'
+    'GkVWRU5UX1RZUEVfQUNDT1VOVF9ERUxFVEVEEFkSJQohRVZFTlRfVFlQRV9QRVJTT05BTF9UT0'
+    'tFTl9DUkVBVEVEEFoSJQohRVZFTlRfVFlQRV9QRVJTT05BTF9UT0tFTl9SRVZPS0VEEFsSJgoi'
+    'RVZFTlRfVFlQRV9NQ1BfQ09OTkVDVElPTl9BUFBST1ZFRBBcEiUKIUVWRU5UX1RZUEVfTUNQX0'
+    'NPTk5FQ1RJT05fREVMRVRFRBBdEh8KG0VWRU5UX1RZUEVfSU5TVEFOQ0VfU1RBUlRFRBBeEiYK'
+    'IkVWRU5UX1RZUEVfSU5TVEFOQ0VfQ09ORklHX0NIQU5HRUQQXxIeChpFVkVOVF9UWVBFX0xJQ0'
+    'VOU0VfQ0hBTkdFRBBgEicKI0VWRU5UX1RZUEVfRU5DUllQVElPTl9LRVlfRk9SR09UVEVOEGE=');
+
+@$core.Deprecated('Use eventOutcomeDescriptor instead')
+const EventOutcome$json = {
+  '1': 'EventOutcome',
+  '2': [
+    {'1': 'EVENT_OUTCOME_UNSPECIFIED', '2': 0},
+    {'1': 'EVENT_OUTCOME_SUCCESS', '2': 1},
+    {'1': 'EVENT_OUTCOME_FAILURE', '2': 2},
+  ],
+};
+
+/// Descriptor for `EventOutcome`. Decode as a `google.protobuf.EnumDescriptorProto`.
+final $typed_data.Uint8List eventOutcomeDescriptor = $convert.base64Decode(
+    'CgxFdmVudE91dGNvbWUSHQoZRVZFTlRfT1VUQ09NRV9VTlNQRUNJRklFRBAAEhkKFUVWRU5UX0'
+    '9VVENPTUVfU1VDQ0VTUxABEhkKFUVWRU5UX09VVENPTUVfRkFJTFVSRRAC');
+
+@$core.Deprecated('Use eventSourceDescriptor instead')
+const EventSource$json = {
+  '1': 'EventSource',
+  '2': [
+    {'1': 'EVENT_SOURCE_UNSPECIFIED', '2': 0},
+    {'1': 'EVENT_SOURCE_API', '2': 1},
+    {'1': 'EVENT_SOURCE_HOSTED', '2': 2},
+    {'1': 'EVENT_SOURCE_DASHBOARD', '2': 3},
+    {'1': 'EVENT_SOURCE_ADMIN_API', '2': 4},
+    {'1': 'EVENT_SOURCE_MCP', '2': 5},
+    {'1': 'EVENT_SOURCE_OIDC', '2': 6},
+    {'1': 'EVENT_SOURCE_SYSTEM', '2': 7},
+  ],
+};
+
+/// Descriptor for `EventSource`. Decode as a `google.protobuf.EnumDescriptorProto`.
+final $typed_data.Uint8List eventSourceDescriptor = $convert.base64Decode(
+    'CgtFdmVudFNvdXJjZRIcChhFVkVOVF9TT1VSQ0VfVU5TUEVDSUZJRUQQABIUChBFVkVOVF9TT1'
+    'VSQ0VfQVBJEAESFwoTRVZFTlRfU09VUkNFX0hPU1RFRBACEhoKFkVWRU5UX1NPVVJDRV9EQVNI'
+    'Qk9BUkQQAxIaChZFVkVOVF9TT1VSQ0VfQURNSU5fQVBJEAQSFAoQRVZFTlRfU09VUkNFX01DUB'
+    'AFEhUKEUVWRU5UX1NPVVJDRV9PSURDEAYSFwoTRVZFTlRfU09VUkNFX1NZU1RFTRAH');
+
+@$core.Deprecated('Use eventActorKindDescriptor instead')
+const EventActorKind$json = {
+  '1': 'EventActorKind',
+  '2': [
+    {'1': 'EVENT_ACTOR_KIND_UNSPECIFIED', '2': 0},
+    {'1': 'EVENT_ACTOR_KIND_USER', '2': 1},
+    {'1': 'EVENT_ACTOR_KIND_ACCOUNT', '2': 2},
+    {'1': 'EVENT_ACTOR_KIND_API_KEY', '2': 3},
+    {'1': 'EVENT_ACTOR_KIND_PERSONAL_TOKEN', '2': 4},
+    {'1': 'EVENT_ACTOR_KIND_BOOTSTRAP_TOKEN', '2': 5},
+    {'1': 'EVENT_ACTOR_KIND_SYSTEM', '2': 6},
+    {'1': 'EVENT_ACTOR_KIND_ANONYMOUS', '2': 7},
+  ],
+};
+
+/// Descriptor for `EventActorKind`. Decode as a `google.protobuf.EnumDescriptorProto`.
+final $typed_data.Uint8List eventActorKindDescriptor = $convert.base64Decode(
+    'Cg5FdmVudEFjdG9yS2luZBIgChxFVkVOVF9BQ1RPUl9LSU5EX1VOU1BFQ0lGSUVEEAASGQoVRV'
+    'ZFTlRfQUNUT1JfS0lORF9VU0VSEAESHAoYRVZFTlRfQUNUT1JfS0lORF9BQ0NPVU5UEAISHAoY'
+    'RVZFTlRfQUNUT1JfS0lORF9BUElfS0VZEAMSIwofRVZFTlRfQUNUT1JfS0lORF9QRVJTT05BTF'
+    '9UT0tFThAEEiQKIEVWRU5UX0FDVE9SX0tJTkRfQk9PVFNUUkFQX1RPS0VOEAUSGwoXRVZFTlRf'
+    'QUNUT1JfS0lORF9TWVNURU0QBhIeChpFVkVOVF9BQ1RPUl9LSU5EX0FOT05ZTU9VUxAH');
+
+@$core.Deprecated('Use eventActorDescriptor instead')
+const EventActor$json = {
+  '1': 'EventActor',
+  '2': [
+    {
+      '1': 'kind',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.emailauthn.v1.EventActorKind',
+      '10': 'kind'
+    },
+    {'1': 'id', '3': 2, '4': 1, '5': 9, '10': 'id'},
+    {'1': 'label', '3': 3, '4': 1, '5': 9, '10': 'label'},
+    {'1': 'agent', '3': 4, '4': 1, '5': 9, '10': 'agent'},
+  ],
+};
+
+/// Descriptor for `EventActor`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eventActorDescriptor = $convert.base64Decode(
+    'CgpFdmVudEFjdG9yEjEKBGtpbmQYASABKA4yHS5lbWFpbGF1dGhuLnYxLkV2ZW50QWN0b3JLaW'
+    '5kUgRraW5kEg4KAmlkGAIgASgJUgJpZBIUCgVsYWJlbBgDIAEoCVIFbGFiZWwSFAoFYWdlbnQY'
+    'BCABKAlSBWFnZW50');
+
+@$core.Deprecated('Use eventTargetDescriptor instead')
+const EventTarget$json = {
+  '1': 'EventTarget',
+  '2': [
+    {'1': 'type', '3': 1, '4': 1, '5': 9, '10': 'type'},
+    {'1': 'id', '3': 2, '4': 1, '5': 9, '10': 'id'},
+    {'1': 'label', '3': 3, '4': 1, '5': 9, '10': 'label'},
+    {'1': 'resource', '3': 4, '4': 1, '5': 9, '10': 'resource'},
+  ],
+};
+
+/// Descriptor for `EventTarget`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eventTargetDescriptor = $convert.base64Decode(
+    'CgtFdmVudFRhcmdldBISCgR0eXBlGAEgASgJUgR0eXBlEg4KAmlkGAIgASgJUgJpZBIUCgVsYW'
+    'JlbBgDIAEoCVIFbGFiZWwSGgoIcmVzb3VyY2UYBCABKAlSCHJlc291cmNl');
+
+@$core.Deprecated('Use eventDescriptor instead')
+const Event$json = {
+  '1': 'Event',
+  '2': [
+    {'1': 'name', '3': 1, '4': 1, '5': 9, '10': 'name'},
+    {
+      '1': 'type',
+      '3': 2,
+      '4': 1,
+      '5': 14,
+      '6': '.emailauthn.v1.EventType',
+      '10': 'type'
+    },
+    {
+      '1': 'create_time',
+      '3': 3,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Timestamp',
+      '10': 'createTime'
+    },
+    {'1': 'project', '3': 4, '4': 1, '5': 9, '10': 'project'},
+    {
+      '1': 'outcome',
+      '3': 5,
+      '4': 1,
+      '5': 14,
+      '6': '.emailauthn.v1.EventOutcome',
+      '10': 'outcome'
+    },
+    {'1': 'reason', '3': 6, '4': 1, '5': 9, '10': 'reason'},
+    {
+      '1': 'actor',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.emailauthn.v1.EventActor',
+      '10': 'actor'
+    },
+    {
+      '1': 'target',
+      '3': 8,
+      '4': 1,
+      '5': 11,
+      '6': '.emailauthn.v1.EventTarget',
+      '10': 'target'
+    },
+    {'1': 'email', '3': 9, '4': 1, '5': 9, '10': 'email'},
+    {'1': 'end_user', '3': 10, '4': 1, '5': 9, '10': 'endUser'},
+    {
+      '1': 'user',
+      '3': 11,
+      '4': 1,
+      '5': 11,
+      '6': '.emailauthn.v1.User',
+      '10': 'user'
+    },
+    {
+      '1': 'session',
+      '3': 12,
+      '4': 1,
+      '5': 11,
+      '6': '.emailauthn.v1.Session',
+      '10': 'session'
+    },
+    {'1': 'ip_address', '3': 13, '4': 1, '5': 9, '10': 'ipAddress'},
+    {'1': 'user_agent', '3': 14, '4': 1, '5': 9, '10': 'userAgent'},
+    {'1': 'request_id', '3': 15, '4': 1, '5': 9, '10': 'requestId'},
+    {
+      '1': 'source',
+      '3': 16,
+      '4': 1,
+      '5': 14,
+      '6': '.emailauthn.v1.EventSource',
+      '10': 'source'
+    },
+    {'1': 'oidc_client_id', '3': 17, '4': 1, '5': 9, '10': 'oidcClientId'},
+    {
+      '1': 'detail',
+      '3': 18,
+      '4': 1,
+      '5': 11,
+      '6': '.google.protobuf.Struct',
+      '10': 'detail'
+    },
+  ],
+};
+
+/// Descriptor for `Event`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List eventDescriptor = $convert.base64Decode(
+    'CgVFdmVudBISCgRuYW1lGAEgASgJUgRuYW1lEiwKBHR5cGUYAiABKA4yGC5lbWFpbGF1dGhuLn'
+    'YxLkV2ZW50VHlwZVIEdHlwZRI7CgtjcmVhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1'
+    'Zi5UaW1lc3RhbXBSCmNyZWF0ZVRpbWUSGAoHcHJvamVjdBgEIAEoCVIHcHJvamVjdBI1CgdvdX'
+    'Rjb21lGAUgASgOMhsuZW1haWxhdXRobi52MS5FdmVudE91dGNvbWVSB291dGNvbWUSFgoGcmVh'
+    'c29uGAYgASgJUgZyZWFzb24SLwoFYWN0b3IYByABKAsyGS5lbWFpbGF1dGhuLnYxLkV2ZW50QW'
+    'N0b3JSBWFjdG9yEjIKBnRhcmdldBgIIAEoCzIaLmVtYWlsYXV0aG4udjEuRXZlbnRUYXJnZXRS'
+    'BnRhcmdldBIUCgVlbWFpbBgJIAEoCVIFZW1haWwSGQoIZW5kX3VzZXIYCiABKAlSB2VuZFVzZX'
+    'ISJwoEdXNlchgLIAEoCzITLmVtYWlsYXV0aG4udjEuVXNlclIEdXNlchIwCgdzZXNzaW9uGAwg'
+    'ASgLMhYuZW1haWxhdXRobi52MS5TZXNzaW9uUgdzZXNzaW9uEh0KCmlwX2FkZHJlc3MYDSABKA'
+    'lSCWlwQWRkcmVzcxIdCgp1c2VyX2FnZW50GA4gASgJUgl1c2VyQWdlbnQSHQoKcmVxdWVzdF9p'
+    'ZBgPIAEoCVIJcmVxdWVzdElkEjIKBnNvdXJjZRgQIAEoDjIaLmVtYWlsYXV0aG4udjEuRXZlbn'
+    'RTb3VyY2VSBnNvdXJjZRIkCg5vaWRjX2NsaWVudF9pZBgRIAEoCVIMb2lkY0NsaWVudElkEi8K'
+    'BmRldGFpbBgSIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBmRldGFpbA==');
